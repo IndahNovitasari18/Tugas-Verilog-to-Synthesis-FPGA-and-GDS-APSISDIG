@@ -1,0 +1,11 @@
+STATUS: QUARTUS_NOT_INSTALLED
+Timestamp: 2026-12-31T12:59:53+07:00
+Checked PATH and standard WSL/Linux/Windows directories:
+  - PATH (quartus_sh)
+  - /opt/intelFPGA*/*/quartus/bin/quartus_sh
+  - /opt/altera*/*/quartus/bin/quartus_sh
+  - /home/gibannn/intelFPGA*/*/quartus/bin/quartus_sh
+  - /mnt/c/intelFPGA*/*/quartus/bin64/quartus_sh.exe
+  - /mnt/c/altera*/*/quartus/bin64/quartus_sh.exe
+Action required: Open maf_io_fpga.qpf in Quartus Prime Lite or run 'quartus_sh --flow compile maf_io_fpga' on a system with Quartus Prime + Cyclone V device support installed.
+No Quartus ALM, Fitter, or TimeQuest Fmax numbers were fabricated.

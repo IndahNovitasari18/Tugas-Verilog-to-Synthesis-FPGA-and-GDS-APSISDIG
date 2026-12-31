@@ -1,0 +1,22 @@
+VCD info: dumpfile tb/waveform_maf_io.vcd opened for output.
+PASS reset_warm_start: 5 outputs, 0 reset cancellations
+PASS constant_zero: 8 outputs, 0 reset cancellations
+PASS constant_max: 8 outputs, 0 reset cancellations
+PASS step: 14 outputs, 0 reset cancellations
+PASS impulse: 8 outputs, 0 reset cancellations
+PASS alternating: 12 outputs, 0 reset cancellations
+PASS arithmetic_boundaries: 11 outputs, 0 reset cancellations
+PASS random_seed_A5D16: 512 outputs, 0 reset cancellations
+PASS back_to_back: 8 outputs, 0 reset cancellations
+PASS idle_gaps: 5 outputs, 0 reset cancellations
+PASS reset_in_SUB_OLD: 2 outputs, 1 reset cancellations
+PASS reset_in_ADD_NEW: 2 outputs, 1 reset cancellations
+PASS reset_in_OUTPUT: 2 outputs, 1 reset cancellations
+PASS unit_sync_reset: 3 checks
+PASS unit_input_capture_and_hold: 6 checks
+PASS unit_div4_exhaustive_1024: 1024 sums (2048 active+hold checks)
+PASS unit_simultaneous_io: 2 checks
+Reset coverage during active phases: SUB_OLD=1 ADD_NEW=1 OUTPUT=1
+PASS: 13 protocol scenarios (597 outputs, 3 reset cancellations, 1740 busy cycles) + 4 unit suites (2059 unit checks)
+checks=9421; errors=0; RESULT: PASS
+tb/tb_maf_io.sv:356: $finish called at 180501000 (1ps)
